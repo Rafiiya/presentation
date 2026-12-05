@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restoran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- Google Fonts: Nunito, Heebo, and Pacifico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body id="top">
+
+    <!-- ========= 1. STICKY HEADER & NAVIGATION ============== -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#top" class="brand-logo">
+                <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                <span>Restoran</span>
+            </a>
+
+            <!-- Mobile Hamburger Checkbox & Label -->
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox" aria-label="Toggle Menu">
+            <label for="nav-toggle" class="nav-hamburger" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-menu" aria-label="Main Navigation">
+                <a href="#top" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Service</a>
+
+                <div class="dropdown">
+                    <a href="#reservation" class="nav-link">
+                        Pages
+                        <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#reservation" class="dropdown-item">Booking</a>
+                        <a href="#team" class="dropdown-item">Our Team</a>
+                        <a href="#testimonial" class="dropdown-item">Testimonial</a>
+                    </div>
+                </div>
+
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#reservation" class="btn btn-primary nav-cta">Book A Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ====== 2. HERO SECTION ======= -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Enjoy Our<br>Delicious Meal</h1>
+                <p>
+                    Experience artisanal gastronomy crafted with locally harvested seasonal ingredients, wood-fired
+                    mastery, and warm hospitality in an unforgettable setting.
+                </p>
+                <div class="hero-actions">
+                    <a href="#reservation" class="btn btn-primary">Book A Table</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="https://preview.themewagon.com/restoran/img/hero.png" alt="Signature Wood-Fired Grill Platter"
+                    class="hero-platter">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================================
+       3. SERVICES SECTION (4-CARD GRID)
+       ======================================================================== -->
+    <section class="section-padding" id="services">
+        <div class="container">
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <article class="service-card">
+                    <i class="fa-solid fa-user-tie service-icon" aria-hidden="true"></i>
+                    <h5>Master Chefs</h5>
+                    <p>Internationally acclaimed culinary artisans bringing decades of fine-dining passion to every
+                        dish.</p>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="service-card">
+                    <i class="fa-solid fa-utensils service-icon" aria-hidden="true"></i>
+                    <h5>Quality Food</h5>
+                    <p>Farm-to-table organic produce, prime dry-aged cuts, and authentic spices sourced fresh each
+                        morning.</p>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="service-card">
+                    <i class="fa-solid fa-cart-plus service-icon" aria-hidden="true"></i>
+                    <h5>Online Order</h5>
+                    <p>Seamless digital ordering with insulated express delivery straight from our kitchen to your
+                        doorstep.</p>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="service-card">
+                    <i class="fa-solid fa-headset service-icon" aria-hidden="true"></i>
+                    <h5>24/7 Service</h5>
+                    <p>Dedicated hospitality concierge available round the clock for table bookings, private dining, and
+                        events.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== 4. ABOUT US SECTION (2x2 STAGGERED GALLERY + STATS) =========== -->
+    <section class="section-padding" id="about" style="padding-top: 1rem;">
+        <div class="container about-grid">
+            <div class="about-gallery">
+                <div class="about-img-wrap tile-1">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+                        alt="Main Dining Room">
+                </div>
+                <div class="about-img-wrap tile-2">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80"
+                        alt="Evening Candlelight Table">
+                </div>
+                <div class="about-img-wrap tile-3">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80"
+                        alt="Chef Tasting Course">
+                </div>
+                <div class="about-img-wrap tile-4">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80"
+                        alt="Seasonal Banquet Spread">
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-subtitle">About Us</span>
+                <h2 class="section-title">
+                    Welcome to <i class="fa-solid fa-utensils about-heading-icon" aria-hidden="true"></i> Restoran
+                </h2>
+                <p>
+                    Founded on a devotion to heartfelt hospitality and bold, honest flavors, Restoran has welcomed
+                    guests for over fifteen years. Every dish reflects timeless culinary heritage elevated with
+                    contemporary technique.
+                </p>
+                <p>
+                    From sunlit morning brunches to candlelit tasting dinners, our brigade prepares every sauce, pastry,
+                    and wood-fired specialty from scratch daily.
+                </p>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <span class="stat-number">15</span>
+                        <div class="stat-label">
+                            <span>Years of</span>
+                            <strong>Experience</strong>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-number">50</span>
+                        <div class="stat-label">
+                            <span>Popular</span>
+                            <strong>Master Chefs</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#menu" class="btn btn-primary">Read More</a>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+
+</html>
